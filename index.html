@@ -40,7 +40,7 @@ body{
   line-height:1.6;
 }
 
-/* Header sesuai wireframe */
+/* Header */
 header{
   position:sticky;
   top:env(safe-area-inset-top,0px);
@@ -107,7 +107,7 @@ nav a.nav-quiz:hover, nav a.nav-quiz.on{
   color:#fff;
 }
 
-/* Container utama vertikal sesuai wireframe */
+/* Container utama */
 main{
   max-width:1040px;
   margin:20px auto;
@@ -117,7 +117,7 @@ main{
   gap:18px;
 }
 
-/* Setiap section menjadi blok kotak mandiri */
+/* Blok section */
 .block-section{
   background:var(--card);
   border:1.5px solid var(--bd);
@@ -152,7 +152,7 @@ main{
 }
 
 h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.25;margin:.3em 0}
-h3{margin-top:0}
+h3{margin-top:0;margin-bottom:8px}
 .hero{display:grid;gap:20px;grid-template-columns:1fr;align-items:center}
 @media(min-width:720px){.hero{grid-template-columns:1.25fr 1fr}}
 
@@ -161,8 +161,11 @@ h3{margin-top:0}
   border:1px solid var(--bd);
   border-radius:10px;
   padding:16px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
 }
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .stack{display:flex;flex-direction:column;gap:14px;margin-top:14px}
 
 .btn{
@@ -181,13 +184,31 @@ h3{margin-top:0}
 .tag{display:inline-block;background:var(--pri2);color:var(--pri);border-radius:6px;padding:3px 10px;font-size:.8rem;font-weight:600}
 .mut{color:var(--mut)}
 
+/* Styling Gambar Nyata */
 .hero-visual{display:flex;flex-direction:column;justify-content:center;gap:10px}
-.hero-image{display:block;width:100%;height:260px;object-fit:contain;border-radius:8px;background:var(--card)}
+.hero-image{display:block;width:100%;height:260px;object-fit:cover;border-radius:8px;background:var(--card)}
 .media{margin:14px 0 0}
-.media img{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;border-radius:8px;background:var(--card)}
-.media figcaption{margin-top:6px;text-align:center;font-size:.85rem;color:var(--mut)}
+.media img{display:block;width:100%;height:auto;max-height:280px;object-fit:cover;border-radius:8px;background:var(--card);border:1px solid var(--bd)}
+.media figcaption{margin-top:6px;text-align:center;font-size:.82rem;color:var(--mut)}
 
-/* Daftar rapi di dalam kartu */
+.card-media{margin:12px 0 0}
+.card-media img{
+  display:block;
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  border-radius:8px;
+  background:var(--card);
+  border:1px solid var(--bd);
+}
+.card-media figcaption{
+  margin-top:5px;
+  text-align:center;
+  font-size:.78rem;
+  color:var(--mut);
+}
+
+/* Daftar rapi */
 .clean-list{
   margin:0;
   padding-left:18px;
@@ -199,7 +220,7 @@ h3{margin-top:0}
   margin-bottom:0;
 }
 
-/* Alur interaktif pada bagian Hubungan */
+/* Alur interaktif */
 .flow{display:flex;flex-direction:column;gap:8px;margin:14px 0}
 .step{display:flex;gap:12px;align-items:center;padding:10px 14px;border:1.5px solid var(--bd);border-radius:8px;background:var(--card);transition:.3s}
 .step.act{border-color:var(--pri);background:var(--pri2);transform:translateX(6px)}
@@ -214,7 +235,6 @@ h3{margin-top:0}
 .prog{height:8px;background:var(--bd);border-radius:9px;overflow:hidden;margin-bottom:8px}
 .prog i{display:block;height:100%;background:var(--pri);transition:.3s}
 
-/* Footer kotak sesuai wireframe */
 footer{
   max-width:1008px;
   margin:0 auto 24px;
@@ -261,7 +281,7 @@ footer{
       <div>
         <span class="tag">Materi SMK Kelas 10 · Semester 1</span>
         <h1>Pahami tubuh manusia dengan cara yang lebih mudah</h1>
-        <p class="mut">Mengapa tangan bisa bergerak saat otak memberi perintah? Jelajahi hubungan sistem saraf dan sistem gerak lewat ilustrasi, materi lengkap, dan kuis interaktif.</p>
+        <p class="mut">Mengapa tangan bisa bergerak saat otak memberi perintah? Jelajahi hubungan sistem saraf dan sistem gerak lewat ilustrasi aktivitas nyata, materi lengkap, dan kuis interaktif.</p>
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">
           <a href="#saraf" class="btn">Mulai Belajar</a>
           <a href="#quiz" class="btn alt">Langsung ke Kuis</a>
@@ -269,28 +289,51 @@ footer{
       </div>
       <div class="sub-card hero-visual">
         <figure class="media" style="margin:0">
-          <img class="hero-image" src="images/ilustrasi-sistem-saraf-dan-gerak.png" alt="Ilustrasi hubungan sistem saraf dan sistem gerak manusia" loading="eager" decoding="async">
-          <figcaption>Otak → sumsum tulang belakang → saraf tepi → otot</figcaption>
+          <img class="hero-image" src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8" alt="Aktivitas fisik harian yang melibatkan koordinasi saraf dan otot" loading="eager" decoding="async">
+          <figcaption>Koordinasi tubuh dalam aktivitas harian</figcaption>
         </figure>
       </div>
     </div>
 
     <div class="grid" style="margin-top:18px">
       <div class="sub-card">
-        <h3>🧠 Sistem Saraf</h3>
-        <p class="mut" style="margin-bottom:0">Menerima rangsangan, mengolah informasi, dan menghasilkan respons.</p>
+        <div>
+          <h3>🧠 Sistem Saraf</h3>
+          <p class="mut" style="margin-bottom:0">Menerima rangsangan, mengolah informasi, dan menghasilkan respons.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8" alt="Seseorang sedang fokus belajar menggunakan sistem saraf" loading="lazy" decoding="async">
+        </figure>
       </div>
+
       <div class="sub-card">
-        <h3>🦴 Sistem Gerak</h3>
-        <p class="mut" style="margin-bottom:0">Tulang, sendi, dan otot bekerja sama agar tubuh dapat bergerak.</p>
+        <div>
+          <h3>🦴 Sistem Gerak</h3>
+          <p class="mut" style="margin-bottom:0">Tulang, sendi, dan otot bekerja sama agar tubuh dapat bergerak.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8" alt="Seseorang sedang berlari menunjukkan sistem gerak yang aktif" loading="lazy" decoding="async">
+        </figure>
       </div>
+
       <div class="sub-card">
-        <h3>🩺 Gangguan Tulang</h3>
-        <p class="mut" style="margin-bottom:0">Mengenal kelainan postur dan kesehatan tulang seperti kifosis, skoliosis, dan osteoporosis.</p>
+        <div>
+          <h3>🩺 Gangguan Tulang</h3>
+          <p class="mut" style="margin-bottom:0">Mengenal kelainan postur dan kesehatan tulang seperti kifosis, skoliosis, dan osteoporosis.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12" alt="Pemeriksaan postur tubuh dan pencegahan gangguan tulang" loading="lazy" decoding="async">
+        </figure>
       </div>
+
       <div class="sub-card">
-        <h3>🔗 Hubungan Keduanya</h3>
-        <p class="mut" style="margin-bottom:0">Sistem saraf mengolah informasi, kemudian efektor seperti otot menghasilkan respons.</p>
+        <div>
+          <h3>🔗 Hubungan Keduanya</h3>
+          <p class="mut" style="margin-bottom:0">Sistem saraf mengolah informasi, kemudian efektor seperti otot menghasilkan respons.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="Aktivitas menulis yang melibatkan koordinasi saraf dan otot tangan" loading="lazy" decoding="async">
+        </figure>
       </div>
     </div>
   </section>
@@ -303,12 +346,11 @@ footer{
       <p class="section-lead">Sistem saraf menerima rangsangan, mengolah informasi, dan membantu tubuh menghasilkan respons.</p>
     </div>
 
-    <p>Sistem saraf adalah jaringan yang mengatur dan mengoordinasikan seluruh aktivitas tubuh. Setiap kali kamu melihat, mendengar, berpikir, atau menggerakkan tangan, sistem saraf sedang bekerja. Fungsinya ada tiga: <b>menerima rangsangan</b>, <b>mengolah informasi</b>, dan <b>menghasilkan respons</b>.</p>
+    <p>Sistem saraf adalah jaringan yang mengatur dan mengoordinasikan seluruh aktivitas tubuh. Setiap kali kamu melihat, mendengar, berpikir, atau menggerakkan tangan, sistem saraf sedang bekerja.</p>
 
-    <!-- Gambar 1: Sistem Saraf Manusia -->
     <figure class="media">
-      <img src="images/sistem-saraf-manusia.png" alt="Ilustrasi sistem saraf manusia" loading="lazy" decoding="async">
-      <figcaption>Sistem Saraf Manusia</figcaption>
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8" alt="Seseorang membaca buku dengan konsentrasi penuh" loading="lazy" decoding="async">
+      <figcaption>Aktivitas sehari-hari yang mengandalkan kerja sistem saraf</figcaption>
     </figure>
 
     <h3 style="margin-top:18px">Bagian-bagian utama</h3>
@@ -317,50 +359,77 @@ footer{
 
     <div class="stack">
       <div class="sub-card">
-        <h3>Sel saraf (neuron)</h3>
-        <p>Neuron adalah sel penyusun sistem saraf yang menghantarkan impuls. Satu neuron terdiri dari badan sel, dendrit yang menerima impuls, dan akson yang meneruskan impuls ke sel lain. Pertemuan antarneuron disebut sinapsis, tempat impuls diteruskan dengan bantuan zat kimia.</p>
-        <!-- Gambar 2: Struktur neuron -->
+        <div>
+          <h3>Sel saraf (neuron)</h3>
+          <p>Neuron adalah sel penyusun sistem saraf yang menghantarkan impuls. Satu neuron terdiri dari badan sel, dendrit, dan akson untuk meneruskan sinyal ke sel lain.</p>
+        </div>
         <figure class="media">
-          <img src="images/struktur-neuron.png" alt="Diagram struktur neuron beserta bagian-bagiannya" loading="lazy" decoding="async">
-          <figcaption>Struktur sel saraf (neuron)</figcaption>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Orang berkomunikasi secara aktif menggunakan panca indra dan saraf" loading="lazy" decoding="async">
+          <figcaption>Respon indra dalam kehidupan sehari-hari</figcaption>
         </figure>
       </div>
 
       <div class="sub-card">
-        <h3>Sistem saraf pusat dan sistem saraf tepi</h3>
-        <p><b>Sistem saraf pusat</b> terdiri dari otak dan sumsum tulang belakang. Bagian ini mengolah informasi dan mengambil keputusan.</p>
-        <p style="margin-bottom:0"><b>Sistem saraf tepi</b> terdiri dari saraf-saraf yang menyebar ke seluruh tubuh. Bagian ini membawa informasi dari tubuh ke pusat dan membawa perintah dari pusat ke tubuh.</p>
-        <!-- Gambar 3: Sistem saraf pusat dan tepi -->
+        <div>
+          <h3>Sistem saraf pusat dan sistem saraf tepi</h3>
+          <p><b>Sistem saraf pusat</b> (otak & sumsum tulang belakang) mengambil keputusan, sedangkan <b>sistem saraf tepi</b> membawa sinyal ke seluruh bagian tubuh.</p>
+        </div>
         <figure class="media">
-          <img src="images/sistem-saraf-pusat-dan-tepi.png" alt="Diagram letak sistem saraf pusat dan sistem saraf tepi pada tubuh manusia" loading="lazy" decoding="async">
-          <figcaption>Sistem Saraf Pusat dan Sistem Saraf Tepi</figcaption>
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773" alt="Pengemudi waspada mengandalkan refleks dan saraf tepi serta pusat" loading="lazy" decoding="async">
+          <figcaption>Refleks dan kewaspadaan saat berkendara</figcaption>
         </figure>
       </div>
 
       <div class="grid">
         <div class="sub-card">
-          <h3>Tiga bagian otak</h3>
-          <p style="margin-bottom:0"><b>Otak besar</b>: pusat berpikir, ingatan, kesadaran, dan pengendali gerak sadar. <b>Otak kecil</b>: menjaga keseimbangan dan mengoordinasikan gerakan agar halus. <b>Batang otak</b>: mengatur fungsi vital seperti pernapasan dan detak jantung, serta menghubungkan otak dengan sumsum tulang belakang.</p>
+          <div>
+            <h3>Tiga bagian otak</h3>
+            <p style="margin-bottom:0"><b>Otak besar</b> (berpikir/kesadaran), <b>otak kecil</b> (keseimbangan tubuh saat berjalan), dan <b>batang otak</b> (pengatur napas & detak jantung).</p>
+          </div>
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b" alt="Anak mengendarai sepeda melatih keseimbangan otak kecil" loading="lazy" decoding="async">
+            <figcaption>Menjaga keseimbangan fisik</figcaption>
+          </figure>
         </div>
+
         <div class="sub-card">
-          <h3>Jenis saraf berdasarkan arah impuls</h3>
-          <p style="margin-bottom:0"><b>Saraf sensorik</b> membawa impuls dari reseptor (mata, kulit, telinga, dan lainnya) menuju sistem saraf pusat. <b>Saraf motorik</b> membawa perintah dari sistem saraf pusat menuju efektor, misalnya otot. Ada pula <b>saraf asosiasi</b> yang menghubungkan keduanya di dalam sistem saraf pusat.</p>
+          <div>
+            <h3>Jenis saraf berdasarkan arah impuls</h3>
+            <p style="margin-bottom:0">Saraf sensorik membawa informasi dari indra ke pusat, sementara saraf motorik membawa perintah kembali ke otot.</p>
+          </div>
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="Tangan menyentuh benda panas atau dingin" loading="lazy" decoding="async">
+            <figcaption>Pengiriman sinyal sensorik dan motorik</figcaption>
+          </figure>
         </div>
       </div>
 
       <div class="grid">
         <div class="sub-card">
-          <h3>💡 Tahukah kamu?</h3>
-          <p style="margin-bottom:0">Impuls saraf dapat melaju sangat cepat, bahkan pada saraf tertentu ratusan kilometer per jam. Karena itu kita bisa bereaksi hampir seketika.</p>
+          <div>
+            <h3>💡 Tahukah kamu?</h3>
+            <p style="margin-bottom:0">Impuls saraf melaju sangat cepat dalam hitungan milidetik sehingga kita bisa bereaksi seketika terhadap situasi mendadak.</p>
+          </div>
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846" alt="Seseorang menangkap bola dengan cepat" loading="lazy" decoding="async">
+            <figcaption>Kecepatan reaksi kilat tubuh</figcaption>
+          </figure>
         </div>
+
         <div class="sub-card">
-          <h3>🛡️ Cara menjaga sistem saraf</h3>
-          <p style="margin-bottom:0">Tidur cukup, makan bergizi, rutin berolahraga, mengelola stres, dan memakai pelindung kepala saat berkendara atau berolahraga berisiko.</p>
+          <div>
+            <h3>🛡️ Cara menjaga sistem saraf</h3>
+            <p style="margin-bottom:0">Tidur malam yang cukup, mengonsumsi makanan bergizi, dan menghindari stres berlebihan untuk menjaga kesehatan mental.</p>
+          </div>
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55" alt="Seseorang tidur nyenyak di malam hari" loading="lazy" decoding="async">
+            <figcaption>Istirahat cukup untuk memulihkan saraf</figcaption>
+          </figure>
         </div>
       </div>
 
       <div class="sub-card" style="background:var(--pri2);border-color:var(--pri)">
-        <b>Ringkasan Sistem Saraf:</b> sistem saraf menerima rangsangan, mengolahnya di otak atau sumsum tulang belakang, lalu menghasilkan respons melalui efektor seperti otot.
+        <b>Ringkasan Sistem Saraf:</b> sistem saraf menerima rangsangan, mengolahnya di pusat, lalu menghasilkan respons melalui otot efektor.
       </div>
     </div>
   </section>
@@ -370,15 +439,14 @@ footer{
     <div class="section-header">
       <span class="section-badge">Ringkasan Materi #Sistem Gerak</span>
       <h2>Sistem Gerak Manusia</h2>
-      <p class="section-lead">Sistem gerak terdiri dari tulang, sendi, dan otot. Ketiganya bekerja sama agar tubuh dapat bergerak.</p>
+      <p class="section-lead">Sistem gerak terdiri dari tulang, sendi, dan otot yang bekerja selaras agar tubuh dapat bergerak dinamis.</p>
     </div>
 
-    <p>Sistem gerak membuat tubuh dapat berdiri tegak, berpindah tempat, dan melakukan berbagai aktivitas. Sistem ini terdiri dari <b>tulang</b> sebagai alat gerak pasif, serta <b>otot</b> sebagai alat gerak aktif, dengan <b>sendi</b> sebagai penghubung.</p>
+    <p>Sistem gerak menopang tubuh berdiri tegak dan berpindah tempat lewat koordinasi tulang (alat gerak pasif) dan otot (alat gerak aktif).</p>
 
-    <!-- Gambar 4: Sistem Gerak Manusia -->
     <figure class="media">
-      <img src="images/sistem-gerak-manusia.png" alt="Ilustrasi sistem gerak manusia" loading="lazy" decoding="async">
-      <figcaption>Sistem Gerak Manusia (Tulang, Sendi, dan Otot)</figcaption>
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a" alt="Orang melakukan senam peregangan tubuh" loading="lazy" decoding="async">
+      <figcaption>Fleksibilitas dan kelenturan sistem gerak tubuh</figcaption>
     </figure>
 
     <h3 style="margin-top:18px">Bagian-bagian utama</h3>
@@ -387,51 +455,77 @@ footer{
 
     <div class="stack">
       <div class="sub-card">
-        <h3>Fungsi tulang</h3>
-        <p>Tulang menopang dan membentuk tubuh, melindungi organ penting (tengkorak melindungi otak, tulang rusuk melindungi jantung dan paru-paru), menjadi tempat melekatnya otot, serta menyimpan mineral seperti kalsium. Sumsum tulang tertentu juga membentuk sel darah.</p>
-        <!-- Gambar 5: Rangka manusia -->
+        <div>
+          <h3>Fungsi tulang</h3>
+          <p>Tulang memberikan bentuk tubuh, melindungi organ vital (seperti jantung dan paru-paru), serta menjadi tempat melekatnya otot.</p>
+        </div>
         <figure class="media">
-          <img src="images/rangka-manusia.png" alt="Ilustrasi rangka manusia dan bagian-bagian tulang utama" loading="lazy" decoding="async">
-          <figcaption>Rangka manusia</figcaption>
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91" alt="Seseorang berdiri tegak dengan postur tubuh yang kuat" loading="lazy" decoding="async">
+          <figcaption>Peran rangka dalam menopang tubuh</figcaption>
         </figure>
       </div>
 
       <div class="grid">
         <div class="sub-card">
-          <h3>Jenis tulang berdasarkan bentuk</h3>
-          <p><b>Tulang pipa (panjang)</b>, contoh tulang paha dan lengan. <b>Tulang pendek</b>, contoh tulang pergelangan tangan. <b>Tulang pipih</b>, contoh tulang tengkorak dan tulang rusuk. <b>Tulang tidak beraturan</b>, contoh ruas tulang belakang.</p>
-          <p class="mut" style="margin-bottom:0">Orang dewasa memiliki sekitar 206 tulang.</p>
+          <div>
+            <h3>Jenis tulang berdasarkan bentuk</h3>
+            <p style="margin-bottom:0">Meliputi tulang pipa (lengan/paha), tulang pendek (pergelangan), tulang pipih (tengkorak), dan tulang tidak beraturan (ruas tulang belakang).</p>
+          </div>
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48" alt="Seseorang mengangkat beban dengan benar" loading="lazy" decoding="async">
+            <figcaption>Berbagai jenis tulang dalam aktivitas fisik</figcaption>
+          </figure>
         </div>
 
         <div class="sub-card">
-          <h3>Macam-macam sendi</h3>
-          <p style="margin-bottom:0"><b>Sendi engsel</b> bergerak satu arah seperti pintu (siku dan lutut). <b>Sendi putar</b> memungkinkan gerak memutar (pangkal tulang leher). <b>Sendi pelana</b> (pangkal ibu jari). <b>Sendi peluru</b> gerak ke banyak arah (bahu dan panggul). <b>Sendi luncur</b> bergeser terbatas (antarruas tulang belakang).</p>
+          <div>
+            <h3>Macam-macam sendi</h3>
+            <p style="margin-bottom:0">Penghubung antar tulang seperti sendi engsel (siku/lutut), sendi putar (leher), sendi peluru (bahu), dan sendi pelana.</p>
+          </div>
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155" alt="Seseorang menggerakkan sendi siku dan bahu" loading="lazy" decoding="async">
+            <figcaption>Rentang gerak persendian tubuh</figcaption>
+          </figure>
         </div>
       </div>
 
       <div class="sub-card">
-        <h3>Jenis otot</h3>
-        <p><b>Otot rangka</b> melekat pada tulang dan bekerja atas kemauan kita. <b>Otot polos</b> ada pada dinding organ dalam, seperti lambung dan usus, dan bekerja di luar kemauan. <b>Otot jantung</b> hanya ada di jantung dan bekerja terus-menerus tanpa kita sadari.</p>
-        <!-- Gambar 6: Jenis jaringan otot -->
+        <div>
+          <h3>Jenis otot</h3>
+          <p>Otot rangka (gerak sadar), otot polos (organ dalam seperti lambung), dan otot jantung yang bekerja terus menerus tanpa henti.</p>
+        </div>
         <figure class="media">
-          <img src="images/jenis-jaringan-otot.png" alt="Perbandingan jaringan otot rangka, otot polos, dan otot jantung" loading="lazy" decoding="async">
-          <figcaption>Tiga jenis jaringan otot</figcaption>
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd" alt="Seseorang melatih kekuatan otot tubuh" loading="lazy" decoding="async">
+          <figcaption>Aktivitas fisik yang melibatkan kontraksi otot</figcaption>
         </figure>
       </div>
 
       <div class="grid">
         <div class="sub-card">
-          <h3>Cara kerja otot</h3>
-          <p style="margin-bottom:0">Otot menghasilkan gerakan dengan berkontraksi (memendek dan mengeras) lalu relaksasi (memanjang dan mengendur). Otot bekerja berpasangan secara berlawanan. Saat kamu menekuk lengan, otot biseps berkontraksi dan otot triseps relaksasi. Saat lengan diluruskan, keadaannya berbalik.</p>
+          <div>
+            <h3>Cara kerja otot</h3>
+            <p style="margin-bottom:0">Otot bekerja secara berpasangan lewat kontraksi (memendek) dan relaksasi (memanjang), seperti pada otot biseps dan triseps.</p>
+          </div>
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e" alt="Seseorang menekuk lengan menunjukkan kerja otot biseps" loading="lazy" decoding="async">
+            <figcaption>Kontraksi dan relaksasi otot lengan</figcaption>
+          </figure>
         </div>
+
         <div class="sub-card">
-          <h3>Kerja sama tulang, sendi, dan otot</h3>
-          <p style="margin-bottom:0">Otot melekat pada tulang melalui tendon. Ketika otot berkontraksi, ia menarik tulang, dan sendi menjadi poros yang memungkinkan tulang bergerak. Tanpa salah satunya, gerakan tidak bisa terjadi.</p>
+          <div>
+            <h3>Kerja sama tulang, sendi, dan otot</h3>
+            <p style="margin-bottom:0">Otot menarik tulang melalui tendon dengan poros pada sendi sehingga menghasilkan gerakan mekanis yang mulus.</p>
+          </div>
+          <figure class="card-media">
+            <img src="https://images.unsplash.com/photo-1483721310020-03333e577078" alt="Orang berjalan kaki menunjukkan koordinasi gerak" loading="lazy" decoding="async">
+            <figcaption>Sinergi harmonis tulang, sendi, dan otot</figcaption>
+          </figure>
         </div>
       </div>
 
       <div class="sub-card" style="background:var(--pri2);border-color:var(--pri)">
-        <b>Ringkasan Sistem Gerak:</b> tulang menopang tubuh, sendi menghubungkan tulang, dan otot menghasilkan gerakan lewat kontraksi serta relaksasi atas perintah sistem saraf.
+        <b>Ringkasan Sistem Gerak:</b> tulang menopang, sendi menghubungkan, dan otot menggerakkan tubuh atas kendali saraf.
       </div>
     </div>
   </section>
@@ -444,68 +538,118 @@ footer{
       <p class="section-lead">Mengenal berbagai jenis gangguan tulang, dampak yang ditimbulkan bagi tubuh, serta langkah pencegahannya.</p>
     </div>
 
-    <p>Tulang dapat mengalami gangguan maupun kelainan akibat kebiasaan postur tubuh yang salah, kekurangan nutrisi, faktor usia, maupun cedera fisik. Memahami jenis gangguan ini membantu kita menjaga kesehatan rangka sejak dini.</p>
+    <p>Postur tubuh yang salah saat duduk, kurangnya asupan nutrisi, atau cedera dapat memicu gangguan pada rangka tubuh manusia.</p>
 
-    <!-- Gambar 7: Gangguan Tulang -->
     <figure class="media">
-      <img src="images/gangguan-tulang-kelainan.png" alt="Ilustrasi berbagai gangguan dan kelainan pada tulang" loading="lazy" decoding="async">
-      <figcaption>Berbagai Jenis Gangguan dan Kelainan Tulang</figcaption>
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d" alt="Konsultasi kesehatan postur tubuh bersama ahli" loading="lazy" decoding="async">
+      <figcaption>Pentingnya menjaga kesehatan dan postur tulang</figcaption>
     </figure>
 
     <h3 style="margin-top:18px">1. Jenis-jenis Gangguan Tulang</h3>
     <div class="grid">
       <div class="sub-card">
-        <h3>🦴 Kifosis</h3>
-        <p style="margin-bottom:0">Kelainan tulang belakang yang melengkung terlalu jauh ke belakang sehingga punggung atas tampak membungkuk. Umumnya dipicu oleh kebiasaan duduk membungkuk dalam waktu lama.</p>
+        <div>
+          <h3>🦴 Kifosis</h3>
+          <p style="margin-bottom:0">Punggung atas membungkuk berlebihan akibat kebiasaan posisi duduk membungkuk dalam jangka panjang.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12" alt="Seseorang duduk membungkuk di depan laptop" loading="lazy" decoding="async">
+          <figcaption>Kebiasaan pemicu postur bungkuk (Kifosis)</figcaption>
+        </figure>
       </div>
+
       <div class="sub-card">
-        <h3>🦴 Lordosis</h3>
-        <p style="margin-bottom:0">Kelainan tulang belakang bagian pinggang (lumbal) yang melengkung berlebihan ke arah depan, sehingga perut tampak menonjol ke depan dan bokong lebih tertarik ke belakang.</p>
+        <div>
+          <h3>🦴 Lordosis</h3>
+          <p style="margin-bottom:0">Kelengkungan berlebihan pada tulang bagian pinggang ke arah depan membuat perut tampak menonjol.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136" alt="Seseorang berdiri dengan postur pinggang melengkung" loading="lazy" decoding="async">
+          <figcaption>Ilustrasi postur lordosis pada pinggang</figcaption>
+        </figure>
       </div>
+
       <div class="sub-card">
-        <h3>🦴 Skoliosis</h3>
-        <p style="margin-bottom:0">Kelainan tulang belakang yang melengkung ke arah samping menyerupai huruf <b>S</b> atau <b>C</b>, sering membuat bahu atau pinggul tampak tidak sejajar.</p>
+        <div>
+          <h3>🦴 Skoliosis</h3>
+          <p style="margin-bottom:0">Tulang belakang melengkung ke samping membentuk huruf S atau C yang membuat posisi bahu tidak rata.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a" alt="Anak membawa tas ransel berat di satu sisi bahu" loading="lazy" decoding="async">
+          <figcaption>Kebiasaan tidak seimbang pemicu skoliosis</figcaption>
+        </figure>
       </div>
+
       <div class="sub-card">
-        <h3>🦴 Osteoporosis</h3>
-        <p style="margin-bottom:0">Penurunan kepadatan massa tulang yang membuat tulang menjadi keropos, rapuh, dan mudah patah akibat kekurangan kalsium maupun faktor penuaan.</p>
+        <div>
+          <h3>🦴 Osteoporosis</h3>
+          <p style="margin-bottom:0">Penurunan massa tulang yang membuat struktur tulang menjadi keropos dan sangat rentan patah.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150" alt="Lansia mengonsumsi susu kaya kalsium" loading="lazy" decoding="async">
+          <figcaption>Perhatian khusus pencegahan osteoporosis</figcaption>
+        </figure>
       </div>
+
       <div class="sub-card">
-        <h3>🦴 Rakitis</h3>
-        <p style="margin-bottom:0">Pelunakan dan pelemahan tulang pada masa pertumbuhan akibat kekurangan vitamin D, kalsium, atau fosfat, sehingga tulang kaki dapat membengkok menyerupai huruf <b>O</b> atau <b>X</b>.</p>
+        <div>
+          <h3>🦴 Rakitis</h3>
+          <p style="margin-bottom:0">Pelunakan tulang pada masa pertumbuhan akibat kekurangan vitamin D, menyebabkan kaki berbentuk O atau X.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Anak berjemur di bawah sinar matahari pagi" loading="lazy" decoding="async">
+          <figcaption>Pentingnya vitamin D untuk mencegah rakitis</figcaption>
+        </figure>
       </div>
+
       <div class="sub-card">
-        <h3>🦴 Fraktur (Patah Tulang)</h3>
-        <p style="margin-bottom:0">Terputusnya keutuhan jaringan tulang akibat benturan keras, jatuh, atau kecelakaan, baik patah tertutup (tidak menembus kulit) maupun patah terbuka.</p>
+        <div>
+          <h3>🦴 Fraktur (Patah Tulang)</h3>
+          <p style="margin-bottom:0">Kerusakan atau terputusnya keutuhan jaringan tulang akibat benturan keras atau kecelakaan fisik.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd" alt="Atlet mengenakan pelindung keselamatan lengkap" loading="lazy" decoding="async">
+          <figcaption>Pencegahan risiko fraktur saat beraktivitas</figcaption>
+        </figure>
       </div>
     </div>
 
     <div class="grid" style="margin-top:16px">
       <div class="sub-card">
-        <h3>⚠️ 2. Efek Samping dan Dampak</h3>
-        <ul class="clean-list">
-          <li><b>Nyeri kronis dan kekakuan:</b> Muncul rasa pegal atau nyeri berkepanjangan pada punggung, leher, pinggang, dan persendian.</li>
-          <li><b>Keterbatasan gerak:</b> Tubuh sulit berdiri tegak, berjalan seimbang, atau melakukan aktivitas fisik berat dengan nyaman.</li>
-          <li><b>Gangguan fungsi organ dalam:</b> Lengkungan tulang belakang yang parah dapat menekan rongga dada sehingga mengganggu pernapasan dan kerja paru-paru.</li>
-          <li><b>Risiko cedera dan patah tulang:</b> Tulang yang rapuh atau tidak sejajar jauh lebih rentan mengalami keretakan atau patah meski hanya terkena benturan ringan.</li>
-          <li><b>Penurunan rasa percaya diri:</b> Perubahan postur tubuh yang terlihat jelas (seperti punggung bungkuk atau bahu miring) dapat memengaruhi kenyamanan psikologis.</li>
-        </ul>
+        <div>
+          <h3>⚠️ 2. Efek Samping dan Dampak</h3>
+          <ul class="clean-list">
+            <li><b>Nyeri kronis:</b> Muncul rasa pegal dan sakit berkepanjangan pada area punggung, leher, serta pinggang.</li>
+            <li><b>Keterbatasan gerak:</b> Kesulitan berjalan tegak atau melakukan aktivitas harian dengan leluasa.</li>
+            <li><b>Gangguan pernapasan:</b> Tulang punggung yang terlalu bungkuk menekan rongga dada dan mengganggu fungsi paru-paru.</li>
+            <li><b>Penurunan rasa percaya diri:</b> Perubahan bentuk postur fisik dapat memengaruhi kenyamanan psikologis sehari-hari.</li>
+          </ul>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982" alt="Seseorang memegang punggung karena merasa nyeri" loading="lazy" decoding="async">
+          <figcaption>Dampak ketidaknyamanan fisik akibat postur salah</figcaption>
+        </figure>
       </div>
 
       <div class="sub-card">
-        <h3>🛡️ 3. Cara Mencegah Gangguan Tulang</h3>
-        <ul class="clean-list">
-          <li><b>Jaga postur tubuh yang benar:</b> Biasakan duduk dengan punggung tegak dan bahu rileks saat belajar atau menggunakan komputer/ponsel.</li>
-          <li><b>Penuhi kebutuhan kalsium dan vitamin D:</b> Konsumsi susu, ikan, telur, sayuran hijau, serta berjemur di sinar matahari pagi secukupnya.</li>
-          <li><b>Olahraga secara teratur:</b> Lakukan aktivitas fisik seperti jalan kaki, berenang, atau peregangan untuk memperkuat tulang dan otot penyangga punggung.</li>
-          <li><b>Hindari beban berlebih di satu sisi:</b> Gunakan tas ransel di kedua bahu secara seimbang dan tekuk lutut saat mengangkat benda berat dari lantai.</li>
-          <li><b>Gunakan pelindung keselamatan:</b> Pakai perlengkapan pelindung saat berkendara atau berolahraga berisiko untuk mencegah cedera dan fraktur.</li>
-        </ul>
+        <div>
+          <h3>🛡️ 3. Cara Mencegah Gangguan Tulang</h3>
+          <ul class="clean-list">
+            <li><b>Postur ergonomis:</b> Duduk tegak dengan posisi kursi dan meja yang pas saat belajar atau bekerja.</li>
+            <li><b>Nutrisi seimbang:</b> Konsumsi makanan kaya kalsium (susu, ikan) dan vitamin D secara rutin.</li>
+            <li><b>Olahraga teratur:</b> Lakukan peregangan dan latihan fisik ringan untuk memperkuat otot penyangga.</li>
+            <li><b>Angkat beban dengan benar:</b> Tekuk lutut dan jaga punggung tetap lurus saat mengangkat benda dari lantai.</li>
+          </ul>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a" alt="Remaja melakukan peregangan otot dan tulang di taman" loading="lazy" decoding="async">
+          <figcaption>Rutinitas sehat menjaga kesehatan tulang</figcaption>
+        </figure>
       </div>
     </div>
 
     <div class="sub-card" style="margin-top:14px;background:var(--pri2);border-color:var(--pri)">
-      <b>Ringkasan Gangguan Tulang:</b> kelainan seperti kifosis, lordosis, skoliosis, dan osteoporosis dapat memicu nyeri hingga gangguan pernapasan, sehingga perlu dicegah dengan postur tubuh yang baik, asupan kalsium-vitamin D, serta olahraga teratur.
+      <b>Ringkasan Gangguan Tulang:</b> kelainan postur dapat dicegah melalui kebiasaan duduk tegak, asupan gizi yang baik, serta olahraga teratur.
     </div>
   </section>
 
@@ -514,44 +658,60 @@ footer{
     <div class="section-header">
       <span class="section-badge">Ringkasan Materi #Hubungan</span>
       <h2>Hubungan Sistem Saraf dan Sistem Gerak</h2>
-      <p class="section-lead">Sistem saraf mengolah informasi, kemudian efektor seperti otot menghasilkan respons.</p>
+      <p class="section-lead">Sistem saraf mengolah informasi, kemudian efektor seperti otot menghasilkan respons gerakan.</p>
     </div>
 
-    <!-- Gambar 8: Hubungan Saraf dan Gerak -->
-    <figure class="media">
-      <img src="images/hubungan-saraf-dan-gerak.png" alt="Ilustrasi hubungan kerja sama antara sistem saraf dan sistem gerak" loading="lazy" decoding="async">
-      <figcaption>Hubungan Kerja Sama Sistem Saraf dan Sistem Gerak</figcaption>
-    </figure>
-
-    <div class="grid" style="margin-top:14px">
+    <div class="grid">
       <div class="sub-card">
-        <h3>Bagaimana Keduanya Bekerja Sama?</h3>
-        <p>Otot tidak bergerak sendiri. Perintah dari otak atau sumsum tulang belakang dikirim lewat <b>saraf motorik</b>, dan otot berperan sebagai <b>efektor</b> yang menghasilkan respons gerakan pada tulang dan sendi.</p>
-        <p style="margin-bottom:0">Berdasarkan kesadaran, gerakan dibagi menjadi <b>gerak sadar</b> (diproses otak) dan <b>gerak refleks</b> (diproses cepat oleh sumsum tulang belakang).</p>
-      </div>
-
-      <div class="sub-card">
-        <h3>Simulasi Alur Impuls Gerak</h3>
-        <div class="tabs">
-          <button class="btn" id="bSadar">Gerak Sadar</button>
-          <button class="btn alt" id="bRefleks">Gerak Refleks</button>
-          <button class="btn alt" id="play">▶ Putar Alur</button>
+        <div>
+          <h3>Bagaimana Keduanya Bekerja Sama?</h3>
+          <p>Otot tidak bergerak sendiri. Perintah dari pusat saraf dikirim lewat saraf motorik menuju otot sebagai efektor pada tulang dan sendi.</p>
         </div>
-        <p class="mut" id="alurDesc" style="font-size:.9rem;margin-bottom:8px"></p>
-        <div class="flow" id="flow"></div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="Aktivitas menulis di atas kertas dengan teliti" loading="lazy" decoding="async">
+          <figcaption>Sinergi perintah otak dan gerakan tangan</figcaption>
+        </figure>
+      </div>
+
+      <div class="sub-card">
+        <div>
+          <h3>Simulasi Alur Impuls Gerak</h3>
+          <div class="tabs">
+            <button class="btn" id="bSadar">Gerak Sadar</button>
+            <button class="btn alt" id="bRefleks">Gerak Refleks</button>
+            <button class="btn alt" id="play">▶ Putar Alur</button>
+          </div>
+          <p class="mut" id="alurDesc" style="font-size:.9rem;margin-bottom:8px"></p>
+          <div class="flow" id="flow"></div>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420" alt="Seseorang bermain game yang membutuhkan ketangkasan respons" loading="lazy" decoding="async">
+          <figcaption>Simulasi kecepatan reaksi tubuh</figcaption>
+        </figure>
       </div>
     </div>
 
     <div class="grid" style="margin-top:14px">
       <div class="sub-card">
-        <h3>Gerak Sadar</h3>
-        <p>Gerak sadar dilakukan atas kemauan sendiri dan melibatkan otak. Contoh: mengambil buku dari meja.</p>
-        <p class="mut" style="margin-bottom:0"><b>Alur:</b> rangsangan (melihat buku) → reseptor (mata) → saraf sensorik → otak → sumsum tulang belakang → saraf motorik → otot tangan → tangan meraih buku.</p>
+        <div>
+          <h3>Gerak Sadar</h3>
+          <p>Gerak yang disengaja dan diproses melalui otak. Contoh: mengambil buku di atas meja.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8" alt="Seseorang mengambil buku dari atas meja belajar" loading="lazy" decoding="async">
+          <figcaption>Contoh nyata aktivitas gerak sadar</figcaption>
+        </figure>
       </div>
+
       <div class="sub-card">
-        <h3>Gerak Refleks</h3>
-        <p>Gerak refleks adalah respons cepat yang terjadi tanpa menunggu perintah sadar dari otak. Contoh: menarik tangan ketika tersentuh benda panas atau mengedip saat ada debu.</p>
-        <p class="mut" style="margin-bottom:0"><b>Alur:</b> rangsangan → reseptor → saraf sensorik → sumsum tulang belakang → saraf motorik → otot → gerakan. Otak baru menyadari kejadiannya setelah itu.</p>
+        <div>
+          <h3>Gerak Refleks</h3>
+          <p>Gerak kilat tanpa perintah sadar otak yang diproses cepat lewat sumsum tulang belakang untuk perlindungan diri.</p>
+        </div>
+        <figure class="card-media">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846" alt="Seseorang menarik tangan secara reflek saat kaget" loading="lazy" decoding="async">
+          <figcaption>Contoh nyata respons gerak refleks kilat</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -574,15 +734,15 @@ footer{
 
 <script>
 const S = [
-  ["Otak", "Pusat pengolahan informasi dan koordinasi tubuh."],
-  ["Sumsum tulang belakang", "Jalur penghantar impuls saraf dan pusat refleks tertentu."],
-  ["Saraf tepi", "Menghubungkan sistem saraf pusat dengan seluruh bagian tubuh."]
+  ["Otak", "Pusat pengolahan informasi dan koordinasi tubuh.", "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8"],
+  ["Sumsum tulang belakang", "Jalur penghantar impuls saraf dan pusat refleks tertentu.", "https://images.unsplash.com/photo-1516321318423-f06f85e504b3"],
+  ["Saraf tepi", "Menghubungkan sistem saraf pusat dengan seluruh bagian tubuh.", "https://images.unsplash.com/photo-1483721310020-03333e577078"]
 ];
 
 const G = [
-  ["Tulang", "Menopang tubuh dan melindungi organ dalam."],
-  ["Sendi", "Menghubungkan tulang dan memungkinkan gerakan tertentu."],
-  ["Otot", "Berkontraksi dan relaksasi untuk menghasilkan gerakan."]
+  ["Tulang", "Menopang tubuh dan melindungi organ dalam.", "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91"],
+  ["Sendi", "Menghubungkan tulang dan memungkinkan gerakan tertentu.", "https://images.unsplash.com/photo-1574680096145-d05b474e2155"],
+  ["Otot", "Berkontraksi dan relaksasi untuk menghasilkan gerakan.", "https://images.unsplash.com/photo-1517838277536-f5f99be501cd"]
 ];
 
 function cards(id, arr, em) {
@@ -591,9 +751,10 @@ function cards(id, arr, em) {
     const d = document.createElement('div');
     d.className = 'sub-card';
     d.style.cursor = 'pointer';
-    d.innerHTML = '<h3>' + em[i] + ' ' + a[0] + '</h3><p class="mut" style="margin-bottom:0">Klik untuk melihat fungsi</p>';
+    const imgHtml = '<figure class="card-media"><img src="' + a[2] + '" alt="Aktivitas ' + a[0] + '" loading="lazy" decoding="async"></figure>';
+    d.innerHTML = '<div><h3>' + em[i] + ' ' + a[0] + '</h3><p class="mut" style="margin-bottom:0">Klik untuk melihat fungsi</p></div>' + imgHtml;
     d.onclick = () => {
-      d.innerHTML = '<h3>' + em[i] + ' ' + a[0] + '</h3><p style="margin-bottom:0">' + a[1] + '</p>';
+      d.innerHTML = '<div><h3>' + em[i] + ' ' + a[0] + '</h3><p style="margin-bottom:0">' + a[1] + '</p></div>' + imgHtml;
     };
     el.appendChild(d);
   });
@@ -619,7 +780,7 @@ window.addEventListener('scroll', () => {
   });
 });
 
-// Simulasi alur gerak sadar & refleks pada bagian Hubungan
+// Simulasi alur gerak sadar & refleks
 const F = {
   sadar: {
     d: "Contoh: mengambil buku dari meja. Dilakukan atas kemauan sendiri, melibatkan otak.",
