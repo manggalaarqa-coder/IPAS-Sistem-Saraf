@@ -73,7 +73,7 @@ header{
 }
 nav{
   display:flex;
-  gap:8px;
+  gap:6px;
   flex-wrap:wrap;
   align-items:center;
 }
@@ -82,9 +82,9 @@ nav a{
   border:1.5px solid var(--bd);
   background:var(--card);
   color:var(--tx);
-  padding:7px 12px;
+  padding:7px 10px;
   border-radius:6px;
-  font-size:0.8rem;
+  font-size:0.78rem;
   font-weight:600;
   letter-spacing:0.3px;
   transition:0.2s;
@@ -96,9 +96,9 @@ nav a:hover, nav a.on{
   color:var(--pri);
 }
 nav a.nav-quiz{
-  font-size:0.95rem;
+  font-size:0.9rem;
   font-weight:700;
-  padding:8px 16px;
+  padding:7px 14px;
   border-color:var(--pri);
   color:var(--pri);
 }
@@ -187,6 +187,18 @@ h3{margin-top:0}
 .media img{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;border-radius:8px;background:var(--card)}
 .media figcaption{margin-top:6px;text-align:center;font-size:.85rem;color:var(--mut)}
 
+/* Daftar rapi di dalam kartu */
+.clean-list{
+  margin:0;
+  padding-left:18px;
+}
+.clean-list li{
+  margin-bottom:8px;
+}
+.clean-list li:last-child{
+  margin-bottom:0;
+}
+
 /* Alur interaktif pada bagian Hubungan */
 .flow{display:flex;flex-direction:column;gap:8px;margin:14px 0}
 .step{display:flex;gap:12px;align-items:center;padding:10px 14px;border:1.5px solid var(--bd);border-radius:8px;background:var(--card);transition:.3s}
@@ -229,6 +241,7 @@ footer{
       <a href="#home" class="on">HOME</a>
       <a href="#saraf">SISTEM SARAF</a>
       <a href="#gerak">SISTEM GERAK</a>
+      <a href="#gangguan">GANGGUAN TULANG</a>
       <a href="#hubungan">HUBUNGAN</a>
       <a href="#quiz" class="nav-quiz">QUIZ</a>
     </nav>
@@ -269,6 +282,10 @@ footer{
       <div class="sub-card">
         <h3>🦴 Sistem Gerak</h3>
         <p class="mut" style="margin-bottom:0">Tulang, sendi, dan otot bekerja sama agar tubuh dapat bergerak.</p>
+      </div>
+      <div class="sub-card">
+        <h3>🩺 Gangguan Tulang</h3>
+        <p class="mut" style="margin-bottom:0">Mengenal kelainan postur dan kesehatan tulang seperti kifosis, skoliosis, dan osteoporosis.</p>
       </div>
       <div class="sub-card">
         <h3>🔗 Hubungan Keduanya</h3>
@@ -400,24 +417,80 @@ footer{
         </div>
       </div>
 
-      <div class="grid">
-        <div class="sub-card">
-          <h3>⚠️ Gangguan pada sistem gerak</h3>
-          <p style="margin-bottom:0">Contohnya patah tulang, keseleo, kram otot, dan osteoporosis (tulang rapuh karena kekurangan kalsium).</p>
-        </div>
-        <div class="sub-card">
-          <h3>💪 Cara menjaga sistem gerak</h3>
-          <p style="margin-bottom:0">Cukupi kalsium dan vitamin D, berolahraga teratur, lakukan pemanasan sebelum berolahraga, jaga postur tubuh saat duduk, dan hindari mengangkat beban berlebihan.</p>
-        </div>
-      </div>
-
       <div class="sub-card" style="background:var(--pri2);border-color:var(--pri)">
         <b>Ringkasan Sistem Gerak:</b> tulang menopang tubuh, sendi menghubungkan tulang, dan otot menghasilkan gerakan lewat kontraksi serta relaksasi atas perintah sistem saraf.
       </div>
     </div>
   </section>
 
-  <!-- BLOK 4: HUBUNGAN -->
+  <!-- BLOK 4: GANGGUAN TULANG -->
+  <section id="gangguan" class="block-section">
+    <div class="section-header">
+      <span class="section-badge">Ringkasan Materi #Gangguan Tulang</span>
+      <h2>Gangguan dan Kelainan pada Tulang</h2>
+      <p class="section-lead">Mengenal berbagai jenis gangguan tulang, dampak yang ditimbulkan bagi tubuh, serta langkah pencegahannya.</p>
+    </div>
+
+    <p>Tulang dapat mengalami gangguan maupun kelainan akibat kebiasaan postur tubuh yang salah, kekurangan nutrisi, faktor usia, maupun cedera fisik. Memahami jenis gangguan ini membantu kita menjaga kesehatan rangka sejak dini.</p>
+
+    <h3 style="margin-top:18px">1. Jenis-jenis Gangguan Tulang</h3>
+    <div class="grid">
+      <div class="sub-card">
+        <h3>🦴 Kifosis</h3>
+        <p style="margin-bottom:0">Kelainan tulang belakang yang melengkung terlalu jauh ke belakang sehingga punggung atas tampak membungkuk. Umumnya dipicu oleh kebiasaan duduk membungkuk dalam waktu lama.</p>
+      </div>
+      <div class="sub-card">
+        <h3>🦴 Lordosis</h3>
+        <p style="margin-bottom:0">Kelainan tulang belakang bagian pinggang (lumbal) yang melengkung berlebihan ke arah depan, sehingga perut tampak menonjol ke depan dan bokong lebih tertarik ke belakang.</p>
+      </div>
+      <div class="sub-card">
+        <h3>🦴 Skoliosis</h3>
+        <p style="margin-bottom:0">Kelainan tulang belakang yang melengkung ke arah samping menyerupai huruf <b>S</b> atau <b>C</b>, sering membuat bahu atau pinggul tampak tidak sejajar.</p>
+      </div>
+      <div class="sub-card">
+        <h3>🦴 Osteoporosis</h3>
+        <p style="margin-bottom:0">Penurunan kepadatan massa tulang yang membuat tulang menjadi keropos, rapuh, dan mudah patah akibat kekurangan kalsium maupun faktor penuaan.</p>
+      </div>
+      <div class="sub-card">
+        <h3>🦴 Rakitis</h3>
+        <p style="margin-bottom:0">Pelunakan dan pelemahan tulang pada masa pertumbuhan akibat kekurangan vitamin D, kalsium, atau fosfat, sehingga tulang kaki dapat membengkok menyerupai huruf <b>O</b> atau <b>X</b>.</p>
+      </div>
+      <div class="sub-card">
+        <h3>🦴 Fraktur (Patah Tulang)</h3>
+        <p style="margin-bottom:0">Terputusnya keutuhan jaringan tulang akibat benturan keras, jatuh, atau kecelakaan, baik patah tertutup (tidak menembus kulit) maupun patah terbuka.</p>
+      </div>
+    </div>
+
+    <div class="grid" style="margin-top:16px">
+      <div class="sub-card">
+        <h3>⚠️ 2. Efek Samping dan Dampak</h3>
+        <ul class="clean-list">
+          <li><b>Nyeri kronis dan kekakuan:</b> Muncul rasa pegal atau nyeri berkepanjangan pada punggung, leher, pinggang, dan persendian.</li>
+          <li><b>Keterbatasan gerak:</b> Tubuh sulit berdiri tegak, berjalan seimbang, atau melakukan aktivitas fisik berat dengan nyaman.</li>
+          <li><b>Gangguan fungsi organ dalam:</b> Lengkungan tulang belakang yang parah dapat menekan rongga dada sehingga mengganggu pernapasan dan kerja paru-paru.</li>
+          <li><b>Risiko cedera dan patah tulang:</b> Tulang yang rapuh atau tidak sejajar jauh lebih rentan mengalami keretakan atau patah meski hanya terkena benturan ringan.</li>
+          <li><b>Penurunan rasa percaya diri:</b> Perubahan postur tubuh yang terlihat jelas (seperti punggung bungkuk atau bahu miring) dapat memengaruhi kenyamanan psikologis.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>🛡️ 3. Cara Mencegah Gangguan Tulang</h3>
+        <ul class="clean-list">
+          <li><b>Jaga postur tubuh yang benar:</b> Biasakan duduk dengan punggung tegak dan bahu rileks saat belajar atau menggunakan komputer/ponsel.</li>
+          <li><b>Penuhi kebutuhan kalsium dan vitamin D:</b> Konsumsi susu, ikan, telur, sayuran hijau, serta berjemur di sinar matahari pagi secukupnya.</li>
+          <li><b>Olahraga secara teratur:</b> Lakukan aktivitas fisik seperti jalan kaki, berenang, atau peregangan untuk memperkuat tulang dan otot penyangga punggung.</li>
+          <li><b>Hindari beban berlebih di satu sisi:</b> Gunakan tas ransel di kedua bahu secara seimbang dan tekuk lutut saat mengangkat benda berat dari lantai.</li>
+          <li><b>Gunakan pelindung keselamatan:</b> Pakai perlengkapan pelindung saat berkendara atau berolahraga berisiko untuk mencegah cedera dan fraktur.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-card" style="margin-top:14px;background:var(--pri2);border-color:var(--pri)">
+      <b>Ringkasan Gangguan Tulang:</b> kelainan seperti kifosis, lordosis, skoliosis, dan osteoporosis dapat memicu nyeri hingga gangguan pernapasan, sehingga perlu dicegah dengan postur tubuh yang baik, asupan kalsium-vitamin D, serta olahraga teratur.
+    </div>
+  </section>
+
+  <!-- BLOK 5: HUBUNGAN -->
   <section id="hubungan" class="block-section">
     <div class="section-header">
       <span class="section-badge">Ringkasan Materi #Hubungan</span>
@@ -458,18 +531,18 @@ footer{
     </div>
   </section>
 
-  <!-- BLOK 5: KUIS SOAL -->
+  <!-- BLOK 6: KUIS SOAL -->
   <section id="quiz" class="block-section">
     <div class="section-header">
       <span class="section-badge">Evaluasi Pemahaman</span>
       <h2>Kuis Soal</h2>
-      <p class="section-lead">Uji pemahamanmu mengenai sistem saraf, sistem gerak, dan hubungan keduanya.</p>
+      <p class="section-lead">Uji pemahamanmu mengenai sistem saraf, sistem gerak, gangguan tulang, dan hubungan keduanya.</p>
     </div>
     <div class="sub-card" id="quizBox"></div>
   </section>
 </main>
 
-<!-- BLOK 6: FOOTER -->
+<!-- BLOK 7: FOOTER -->
 <footer>
   Anatomiafs · Proyek RPL · HTML, CSS &amp; JavaScript
 </footer>
@@ -582,11 +655,12 @@ play.onclick = () => {
 };
 drawFlow();
 
-// Kuis Interaktif
+// Kuis Interaktif (ditambah soal tentang gangguan tulang)
 const Q = [
   ["Bagian yang menjadi pusat pengolahan informasi dan koordinasi tubuh adalah...", ["Otak", "Sendi", "Tulang", "Otot"], 0, "Otak mengolah informasi dan mengoordinasi tubuh."],
   ["Fungsi utama sendi adalah...", ["Menghasilkan sel darah", "Menghubungkan tulang dan memungkinkan gerak", "Menyimpan energi", "Menghantar impuls"], 1, "Sendi menghubungkan tulang sehingga gerakan tertentu bisa terjadi."],
   ["Otot menghasilkan gerakan dengan cara...", ["Mengeras terus", "Berkontraksi dan relaksasi", "Memanjang saja", "Menyimpan impuls"], 1, "Kontraksi dan relaksasi otot menghasilkan gerakan."],
+  ["Kelainan tulang belakang yang melengkung ke belakang sehingga punggung tampak membungkuk disebut...", ["Lordosis", "Skoliosis", "Kifosis", "Rakitis"], 2, "Kifosis adalah kelainan tulang belakang yang melengkung berlebihan ke belakang."],
   ["Pada gerak refleks, respons dapat diproses cepat oleh...", ["Mata", "Tulang", "Sumsum tulang belakang", "Sendi"], 2, "Sumsum tulang belakang memproses refleks tanpa menunggu perintah sadar otak."],
   ["Urutan yang benar pada gerak sadar adalah...", ["Otot → otak → mata", "Reseptor → saraf sensorik → otak → saraf motorik → otot", "Otak → mata → otot", "Sendi → otak → saraf"], 1, "Rangsangan diterima reseptor, diolah otak, lalu efektor (otot) merespons."]
 ];
@@ -595,13 +669,13 @@ let qi = 0, sc = 0, lock = false;
 function showQ() {
   const el = document.getElementById('quizBox');
   if (qi >= Q.length) {
-    const m = sc == Q.length ? 'Sempurna! 🎉' : sc >= 3 ? 'Bagus, terus belajar!' : 'Ayo ulangi materinya.';
+    const m = sc == Q.length ? 'Sempurna! 🎉' : sc >= 4 ? 'Bagus, terus belajar!' : 'Ayo ulangi materinya.';
     el.innerHTML = '<h3>Skor: ' + sc + ' / ' + Q.length + '</h3><p>' + m + '</p><button class="btn" onclick="qi=0;sc=0;showQ()">Ulangi Kuis</button>';
     return;
   }
   const q = Q[qi];
   lock = false;
-  el.innerHTML = '<div class="prog"><i style="width:' + (qi / Q.length * 100) + '%"></i></div><p class="mut">Soal ' + (qi + 1) + ' dari ' + Q.length + '</p><h3>' + q[0] + '</h3>' + q[1].map((o, i) => '<button class="opt" data-i="' + i + '">' + o + '</button>').join('') + '<p id="fb" style="margin-bottom:0"></p>';
+  el.innerHTML = '<div class="prog"><i style="width:' + (qi / Q.length * 100) + '%"></i></div><p class="mut">Soal ' + (qi + 1) + ' dari ' + Q.length + '</p><h3>'+q[0]+'</h3>' + q[1].map((o, i) => '<button class="opt" data-i="' + i + '">' + o + '</button>').join('') + '<p id="fb" style="margin-bottom:0"></p>';
   el.querySelectorAll('.opt').forEach(b => b.onclick = () => {
     if (lock) return;
     lock = true;
